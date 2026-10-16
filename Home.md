@@ -15,7 +15,7 @@ list prints stored filenames (hashes), one per line, sorted alphabetically. If t
 
 delete removes the note matching the supplied 64-character lowercase SHA-256 hash. It prints an error and returns a non-zero status if the hash is invalid or the note does not exist.
 
-## ## Examples
+## Examples
 
 ```sh
 hash="$(note add "Buy oat milk")"
@@ -23,7 +23,7 @@ note list
 note delete "$hash"
 ```
 
-## ## Development
+## Development
 
 Run tests with:
 
@@ -31,6 +31,6 @@ Run tests with:
 python3 -m unittest discover -s tests -v
 ```
 
-## ## Storage note
+## Storage note
 
 The default `.notes/` directory is intended for local data and is ignored by Git. Notes are plain text and are not encrypted.
